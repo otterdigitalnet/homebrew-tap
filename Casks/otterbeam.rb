@@ -1,8 +1,8 @@
 cask "otterbeam" do
-  version "1.11.502,1422"
-  sha256 "c03d9fcb4ee652ec1017b3a985b803f0db71029a597b4789501a0d2636574fbc"
+  version "1.11.503,1424"
+  sha256 "53ec16b7c15da8860c2cde07741778cf2f4a72c220b0e4138ee332ba061ebb16"
 
-  url "https://beam.otterd.com/releases/macos/OtterBeam-#{version.csv.first}+#{version.csv.second}.dmg"
+  url "https://beam.otterd.com/releases/macos/Otar-#{version.csv.first}+#{version.csv.second}.dmg"
   name "Otar"
   desc "Command your coding agents, terminals and computers from any device"
   homepage "https://beam.otterd.com/about"
