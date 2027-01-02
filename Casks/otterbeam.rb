@@ -1,6 +1,6 @@
 cask "otterbeam" do
-  version "1.11.682,1852"
-  sha256 "7b1704bb9d22c0731f85f64ddec578c047f3c25a1f110693b9947d8c15384877"
+  version "1.11.683,1854"
+  sha256 "e716fa1a621fe421e22a2fe947eda9f98fa846a874c19e51a7a9744c01d13b13"
 
   url "https://beam.otterd.com/releases/macos/Otar-#{version.csv.first}+#{version.csv.second}.dmg"
   name "Otar"
